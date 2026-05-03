@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #4ecdc4;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal {
+    display: none;
+    background: #eee;
+    padding: 20px;
+    position: fixed;
+    top: 20%;
+    left: 40%;
+}
+
+.card {
+    background: #fff;
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+    display: inline-block;
+}
+
+.card img {
+    width: 100%;
+}

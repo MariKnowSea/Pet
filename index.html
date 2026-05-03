@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>PetMatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>PetMatch</h1>
+    <button onclick="abrirLogin()">Login</button>
+</header>
+
+<!-- LOGIN -->
+<div id="loginBox" class="modal">
+    <input id="loginUser" placeholder="Usuário">
+    <input id="loginPass" type="password" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+
+    <p onclick="mostrarCadastro()">Cadastrar</p>
+</div>
+
+<!-- CADASTRO -->
+<div id="registerBox" class="modal">
+    <input id="regUser" placeholder="Usuário">
+    <input id="regPass" type="password" placeholder="Senha">
+    <button onclick="register()">Cadastrar</button>
+</div>
+
+<!-- ADICIONAR PET -->
+<section>
+    <h2>Adicionar Pet</h2>
+    <input id="petName" placeholder="Nome">
+    <input id="petDesc" placeholder="Descrição">
+    <input id="petImg" placeholder="URL da imagem">
+    
+    <select id="petStatus">
+        <option value="perdido">Perdido</option>
+        <option value="encontrado">Encontrado</option>
+    </select>
+
+    <button onclick="addPet()">Salvar</button>
+</section>
+
+<!-- LISTA DE PETS -->
+<section id="pets"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
